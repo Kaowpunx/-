@@ -7,7 +7,7 @@ from datetime import datetime
 from collections import deque
 
 # ==================== CONFIG ====================
-BOT_TOKEN = "YOUR_BOT_TOKEN_HERE"  # ← ใส่ Token บอทของคุณ
+BOT_TOKEN = "MTQ3OTQ2NTExMzcyMjU1MjM1MQ.G6zwIG.dceJrf-_Iyo0q1IHcJE--r3LQrybAnc2eUYJ18"  # ← ใส่ Token บอทของคุณ
 LOG_CHANNEL_ID = None               # ← ใส่ Channel ID สำหรับ log (ไม่บังคับ)
 # ================================================
 
